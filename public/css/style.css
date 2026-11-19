@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 Janat Yasser. All rights reserved. */
 /* AlgoViz: a dark graphite bench, so the algorithm's colours are the only bright thing on screen.
    Grey bars at rest; amber = comparing, red = swapping, mint = in its final place,
    violet = pivot / current node, cyan = being merged, gold = path found.
